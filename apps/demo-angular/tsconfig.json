@@ -3,7 +3,9 @@
   "compilerOptions": {
     "paths": {
       "~/*": ["src/*"],
-      "@demo/shared": ["tools/demo/index.ts"]
+      "@demo/shared": ["tools/demo/index.ts"],
+      "@nativescript/sqlite": ["dist/packages/sqlite"],
+      "@nativescript/sqlite-metal": ["dist/packages/sqlite-metal"]
     }
   },
   "files": ["./references.d.ts", "./src/main.ts", "./src/polyfills.ts"],

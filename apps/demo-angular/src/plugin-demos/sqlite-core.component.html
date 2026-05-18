@@ -1,8 +1,18 @@
 <ActionBar title="sqlite" class="action-bar"> </ActionBar>
-<StackLayout class="p-20">
-  <ScrollView class="h-full">
-    <StackLayout>
-      <Button text="Test sqlite" (tap)="demoShared.testIt()" class="btn btn-primary"></Button>
-    </StackLayout>
-  </ScrollView>
-</StackLayout>
+<ScrollView class="h-full">
+  <StackLayout class="p-10">
+    <Button text="▶ Run All Tests" (tap)="testAll()" class="btn btn-primary"></Button>
+    <Button text="Basic CRUD" (tap)="testBasicCRUD()" class="btn btn-outline"></Button>
+    <Button text="Type Round-trips" (tap)="testTypeRoundtrip()" class="btn btn-outline"></Button>
+    <Button text="selectArray / getArray" (tap)="testSelectArray()" class="btn btn-outline"></Button>
+    <Button text="Sync API" (tap)="testSyncAPI()" class="btn btn-outline"></Button>
+    <Button text="Read Transaction" (tap)="testReadTransaction()" class="btn btn-outline"></Button>
+    <Button text="Savepoints" (tap)="testSavepoint()" class="btn btn-outline"></Button>
+    <Button text="Runtime Info" (tap)="testRuntimeInfo()" class="btn btn-outline"></Button>
+    <Button text="Low-level Transactions" (tap)="testLowLevelTransactions()" class="btn btn-outline"></Button>
+    <Button text="Error Handling" (tap)="testErrorHandling()" class="btn btn-outline"></Button>
+    <Button text="Prepared Statements" (tap)="testPreparedStatements()" class="btn btn-outline"></Button>
+    <Button text="Concurrency" (tap)="testConcurrency()" class="btn btn-outline"></Button>
+    <Button text="Benchmark" (tap)="testBench()" class="btn btn-outline"></Button>
+  </StackLayout>
+</ScrollView>

@@ -3,12 +3,10 @@
   "dependencies": {
     "@nativescript/core": "file:../../node_modules/@nativescript/core",
     "@nativescript/sqlite": "file:../../dist/packages/sqlite",
-    "@nativescript/sqlite-sqlcipher": "file:../../dist/packages/sqlite-sqlcipher",
-    "@nativescript/sqlite-requery": "file:../../dist/packages/sqlite-requery",
     "@nativescript/sqlite-metal": "file:../../dist/packages/sqlite-metal"
   },
   "devDependencies": {
-    "@nativescript/android": "~8.4.0",
-    "@nativescript/ios": "~8.4.0"
+    "@nativescript/android": "~8.9.0",
+    "@nativescript/ios": "~8.9.0"
   }
 }

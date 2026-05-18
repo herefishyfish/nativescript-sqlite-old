@@ -5,7 +5,7 @@
   "sourceRoot": "packages/sqlite",
   "targets": {
     "build": {
-      "executor": "@nrwl/js:tsc",
+      "executor": "@nx/js:tsc",
       "options": {
         "outputPath": "dist/packages/sqlite",
         "tsConfig": "packages/sqlite/tsconfig.json",
@@ -20,14 +20,15 @@
             "input": "packages/sqlite/platforms/",
             "output": "./platforms/"
           }
-        ],
-        "dependsOn": [
-          {
-            "target": "build.all",
-            "projects": "dependencies"
-          }
         ]
-      }
+      },
+      "outputs": ["{workspaceRoot}/dist/packages/sqlite"],
+      "dependsOn": [
+        {
+          "target": "build.all",
+          "projects": "dependencies"
+        }
+      ]
     },
     "build.all": {
       "executor": "nx:run-commands",
@@ -55,7 +56,7 @@
       }
     },
     "lint": {
-      "executor": "@nrwl/linter:eslint",
+      "executor": "@nx/eslint:eslint",
       "options": {
         "lintFilePatterns": ["packages/sqlite/**/*.ts"]
       }

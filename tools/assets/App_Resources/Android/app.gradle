@@ -5,16 +5,23 @@
 //	compile 'com.android.support:recyclerview-v7:+'
 //}
 
+// NOTE: Plugin configuration (fishqlite.sqliteImpl etc.) must be set in
+// gradle.properties — app.gradle is applied AFTER include.gradle, so ext
+// values set here are not visible to plugins during configuration.
+// See App_Resources/Android/gradle.properties.
+
 android {
-  compileSdkVersion 32
+  compileSdkVersion 36
   defaultConfig {
-    minSdkVersion 21
-    targetSdkVersion 32
+    minSdkVersion 23
+    targetSdkVersion 36
     generatedDensities = []
   }
   aaptOptions {
     additionalParameters "--no-version-vectors"
   }
+
+
 
   packagingOptions {
     pickFirst 'lib/armeabi-v7a/libc++_shared.so'
